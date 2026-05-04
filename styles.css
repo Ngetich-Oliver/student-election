@@ -1,0 +1,182 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+
+}
+  .welcome-banner {
+            background: linear-gradient(135deg, #2d5016 0%, #3d6b1f 100%);
+            color: #fff;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(45, 80, 22, 0.2);
+        }
+        .welcome-banner h2 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+        }
+
+        .welcome-banner p {
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+
+        .welcome-banner .username {
+            font-weight: bold;
+            color: #ffeb3b;
+        }
+.header{
+  background-color: #4CAF50;
+    padding: 20px;
+    margin-bottom: 20px;
+    margin-top: 0px;
+    color: white;
+    padding: 10px 0; 
+    text-align: center;
+     display: flex;
+   flex-direction: column; 
+  align-items: center;
+}
+.header-top {
+  background-color: #4CAF50;
+  display: flex;
+  align-items: center;  /* vertical centering */
+  justify-content: center; /* horizontal centering */
+  gap: 10px; /* space between logo and text */
+}
+
+/* Make the logo small and tidy */
+.logo {
+  width: 50px;
+  height: 50px;
+}
+h3{
+    color: #333;
+    text-align: center;
+}
+.header p{
+    text-align: center;
+    color: #666;
+}
+nav {
+    width: 220px;
+    background: #2e7d32;   /* green */
+    height: 100vh;
+    padding: 20px;
+    box-sizing: border-box;
+    color: #fff;
+    position: fixed;       /* stick to left */
+    top: 0;
+    left: 0;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    margin-bottom: 15px;
+}
+
+nav ul li a {
+    display: block;
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+nav ul li a:hover {
+    background: #388e3c;  /* slightly lighter green */
+}
+.content {
+    margin-left: 220px; /* same as nav width */
+    padding: 20px;
+}
+
+form{
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-height: fit-content;
+}
+form label{
+    display: block;
+    margin-bottom: 8px;
+    text-align: center;
+    color: #555;
+}
+form input[type="text"],
+form input[type="password"],
+form input[type="email"],
+form input[type="file"],
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+form input[type="submit"]{
+    width: 100%;
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+form input[type="submit"]:hover{
+    background-color: #45a049;
+}
+.popup {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 15px 25px;
+  border-radius: 6px;
+  font-weight: bold;
+  z-index: 1000;
+  width: auto;
+  max-width: 80%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  animation: fadeInOut 5s ease-in-out forwards;
+  text-align: center;
+}
+
+/* Success Pop-up */
+.popup.success {
+  background-color: #d1e7dd;
+  color: #0f5132;
+  border: 1px solid #badbcc;
+}
+
+/* Error Pop-up */
+.popup.error {
+  background-color: #f8d7da;
+  color: #842029;
+  border: 1px solid #f5c2c7;
+}
+
+/* ---- Animation ---- */
+@keyframes fadeInOut {
+  0% { opacity: 0; top: 0; }
+  10% { opacity: 1; top: 20px; }
+  90% { opacity: 1; top: 20px; }
+  100% { opacity: 0; top: 0; }
+}
+form p{
+    text-align: center;
+    margin-top: 20px;
+}
